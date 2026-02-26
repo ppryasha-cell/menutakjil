@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resep Takjil Buka Puasa - Popon Purnamasari</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .recipe-content {
+            height: calc(100vh - 200px);
+            overflow-y: auto;
+        }
+        /* Custom scrollbar for recipe content */
+        .recipe-content::-webkit-scrollbar {
+            width: 8px;
+        }
+        .recipe-content::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .recipe-content::-webkit-scrollbar-thumb {
+            background: #14532d;
+            border-radius: 10px;
+        }
+        .tab-active {
+            border-bottom: 4px solid #facc15;
+            color: #facc15;
+        }
+        .bg-pattern {
+            background-color: #f0fdf4;
+            background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+        }
+    </style>
+</head>
+<body class="bg-pattern">
+
+    <!-- Header Section -->
+    <header class="bg-green-900 text-white p-6 shadow-lg text-center">
+        <h1 class="text-3xl md:text-4xl font-bold tracking-wider uppercase">KUMPULAN RESEP TAKJIL BUKA PUASA</h1>
+        <p class="text-lg md:text-xl font-light mt-1 opacity-90">Oleh Popon Purnamasari</p>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="bg-green-800 text-white flex justify-center sticky top-0 z-10 shadow-md">
+        <button onclick="showRecipe('pisang-ijo')" id="btn-pisang-ijo" class="px-6 py-4 font-semibold hover:bg-green-700 transition-all tab-active">Es Pisang Ijo</button>
+        <button onclick="showRecipe('buko-pandan')" id="btn-buko-pandan" class="px-6 py-4 font-semibold hover:bg-green-700 transition-all">Buko Pandan</button>
+        <button onclick="showRecipe('kolak-pisang')" id="btn-kolak-pisang" class="px-6 py-4 font-semibold hover:bg-green-700 transition-all">Kolak Pisang</button>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="container mx-auto max-w-5xl p-4 md:p-8">
+        
+        <!-- Es Pisang Ijo -->
+        <div id="recipe-pisang-ijo" class="recipe-container bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row animate-fade-in">
+            <div class="md:w-1/2 h-64 md:h-auto overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?q=80&w=1000&auto=format&fit=crop" alt="Es Pisang Ijo" class="w-full h-full object-cover">
+            </div>
+            <div class="md:w-1/2 p-6 md:p-10 recipe-content">
+                <h2 class="text-3xl font-bold text-green-900 mb-4 border-b-2 border-green-200 pb-2">Es Pisang Ijo</h2>
+                <div class="mb-6">
+                    <h3 class="font-bold text-lg text-green-700">Alat:</h3>
+                    <p class="text-gray-600">Panci kukusan, Wadah, Spatula, Plastik alas.</p>
+                </div>
+                <div class="mb-6">
+                    <h3 class="font-bold text-lg text-green-700">Bahan:</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>6 buah pisang raja (kukus)</li>
+                        <li>150g tepung beras & 150g tepung terigu</li>
+                        <li>60g gula pasir</li>
+                        <li>300ml santan kental</li>
+                        <li>250ml air pandan/suji (pewarna hijau)</li>
+                        <li>Sejumput garam</li>
+                        <li>Pelengkap: Bubur sumsum, Sirup DHT/Merah, Susu kental manis, Es serut.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-green-700">Cara Membuat:</h3>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li>Campur tepung beras, terigu, santan, air pandan, gula, dan garam. Masak hingga kalis.</li>
+                        <li>Ambil sedikit adonan, pipihkan di atas plastik.</li>
+                        <li>Letakkan pisang kukus di atasnya, lalu gulung hingga tertutup rata.</li>
+                        <li>Kukus kembali selama 15-20 menit hingga matang.</li>
+                        <li>Sajikan pisang ijo yang sudah dipotong-potong bersama bubur sumsum, sirup, dan es serut.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Buko Pandan -->
+        <div id="recipe-buko-pandan" class="recipe-container hidden bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-1/2 h-64 md:h-auto overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=1000&auto=format&fit=crop" alt="Buko Pandan" class="w-full h-full object-cover">
+            </div>
+            <div class="md:w-1/2 p-6 md:p-10 recipe-content">
+                <h2 class="text-3xl font-bold text-green-900 mb-4 border-b-2 border-green-200 pb-2">Buko Pandan</h2>
+                <div class="mb-6">
+                    <h3 class="font-bold text-lg text-green-700">Alat:</h3>
+                    <p class="text-gray-600">Panci, Wadah besar, Parutan keju.</p>
+                </div>
+                <div class="mb-6">
+                    <h3 class="font-bold text-lg text-green-700">Bahan:</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>1 bungkus agar-agar hijau (rasa pandan)</li>
+                        <li>1 kaleng susu evaporasi</li>
+                        <li>1/2 kaleng susu kental manis</li>
+                        <li>Daging kelapa muda secukupnya</li>
+                        <li>Nata de coco (buang airnya)</li>
+                        <li>Mutiara sagu (opsional)</li>
+                        <li>Keju parut untuk topping</li>
+                        <li>Pasta pandan secukupnya</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-green-700">Cara Membuat:</h3>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li>Masak agar-agar sesuai petunjuk kemasan, biarkan mengeras lalu potong kotak kecil.</li>
+                        <li>Dalam wadah besar, campurkan susu evaporasi, susu kental manis, dan pasta pandan. Aduk rata.</li>
+                        <li>Masukkan potongan agar-agar, kelapa muda, nata de coco, dan mutiara sagu.</li>
+                        <li>Simpan di lemari es hingga benar-benar dingin.</li>
+                        <li>Sajikan dalam mangkuk dengan taburan keju parut yang melimpah.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kolak Pisang -->
+        <div id="recipe-kolak-pisang" class="recipe-container hidden bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-1/2 h-64 md:h-auto overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1594911774882-75d311902404?q=80&w=1000&auto=format&fit=crop" alt="Kolak Pisang" class="w-full h-full object-cover">
+            </div>
+            <div class="md:w-1/2 p-6 md:p-10 recipe-content">
+                <h2 class="text-3xl font-bold text-green-900 mb-4 border-b-2 border-green-200 pb-2">Kolak Pisang</h2>
+                <div class="mb-6">
+                    <h3 class="font-bold text-lg text-green-700">Alat:</h3>
+                    <p class="text-gray-600">Panci besar, Sendok sayur.</p>
+                </div>
+                <div class="mb-6">
+                    <h3 class="font-bold text-lg text-green-700">Bahan:</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>5 buah pisang kepok (potong miring)</li>
+                        <li>200g ubi jalar (potong kotak)</li>
+                        <li>150g gula merah (sisir halus)</li>
+                        <li>2 sendok makan gula pasir</li>
+                        <li>600ml santan (kekentalan sedang)</li>
+                        <li>2 lembar daun pandan (ikat simpul)</li>
+                        <li>1/2 sdt garam & sedikit vanili</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-green-700">Cara Membuat:</h3>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li>Rebus ubi jalar dengan sedikit air hingga setengah empuk.</li>
+                        <li>Masukkan gula merah, gula pasir, garam, dan daun pandan. Aduk hingga gula larut.</li>
+                        <li>Tuangkan santan perlahan sambil diaduk agar santan tidak pecah.</li>
+                        <li>Masukkan potongan pisang kepok.</li>
+                        <li>Masak hingga pisang matang dan santan mendidih sempurna. Angkat dan sajikan hangat atau dingin.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="fixed bottom-0 w-full bg-green-900 text-white text-center py-2 text-sm">
+        &copy; 2024 Takjil Ramadhan - Popon Purnamasari. Dibuat dengan &hearts; untuk Berbuka.
+    </footer>
+
+    <script>
+        function showRecipe(recipeId) {
+            // Hide all recipes
+            const containers = document.querySelectorAll('.recipe-container');
+            containers.forEach(container => {
+                container.classList.add('hidden');
+            });
+
+            // Show selected recipe
+            document.getElementById('recipe-' + recipeId).classList.remove('hidden');
+
+            // Update Tab styles
+            const buttons = document.querySelectorAll('nav button');
+            buttons.forEach(btn => {
+                btn.classList.remove('tab-active');
+            });
+            document.getElementById('btn-' + recipeId).classList.add('tab-active');
+        }
+    </script>
+</body>
+</html>
